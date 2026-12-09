@@ -1,6 +1,6 @@
 # Ex.No. 6.2 - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 06-12-2026
+### DATE: 09-12-2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -46,8 +46,8 @@
 
 
 
-### Name: Kishore Kumar P
-### Register Number: 26002452
+### Name: Ariya A
+### Register Number: 26009918
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
